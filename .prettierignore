@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-ssr/
+build/
+
+# Testing and coverage
+coverage/
+playwright-report/
+test-results/
+
+# Generated files
+package-lock.json
+
+# Deployment
+.netlify/
