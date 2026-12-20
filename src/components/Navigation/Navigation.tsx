@@ -31,6 +31,22 @@ function Navigation() {
     };
   }, [isMenuOpen]);
 
+  useEffect(() => {
+    const mobileQuery = window.matchMedia('(max-width: 48rem)');
+
+    function handleBreakpointChange(event: MediaQueryListEvent) {
+      if (!event.matches) {
+        setIsMenuOpen(false);
+      }
+    }
+
+    mobileQuery.addEventListener('change', handleBreakpointChange);
+
+    return () => {
+      mobileQuery.removeEventListener('change', handleBreakpointChange);
+    };
+  }, []);
+
   function handleKeyDown(event: React.KeyboardEvent<HTMLElement>) {
     if (event.key === 'Escape' && isMenuOpen) {
       closeMenu();
