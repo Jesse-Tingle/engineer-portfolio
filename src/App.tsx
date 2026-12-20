@@ -1,9 +1,15 @@
+import Navigation from './components/Navigation/Navigation';
+
 function App() {
   return (
-    <main>
-      <h1>Jesse Tingle</h1>
-      <p>Full-Stack Software Engineer</p>
-    </main>
+    <div id="top">
+      <Navigation />
+
+      <main className="container section">
+        <h1>Jesse Tingle</h1>
+        <p>Full-Stack Software Engineer</p>
+      </main>
+    </div>
   );
 }
 
