@@ -1,3 +1,4 @@
+import HeroIllustration from '../../components/HeroIllustration/HeroIllustration';
 import styles from './Hero.module.css';
 
 function Hero() {
@@ -41,7 +42,9 @@ function Hero() {
           </div>
         </div>
 
-        <div className={styles.illustration} aria-hidden="true" />
+        <div className={styles.illustration} aria-hidden="true">
+          <HeroIllustration />
+        </div>
       </div>
     </section>
   );
