@@ -1,0 +1,58 @@
+/* Projects section */
+.projects {
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+/* Section header */
+.header {
+  margin-bottom: var(--space-20);
+}
+
+/* Section label */
+.eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+/* Section heading */
+.title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+/* Orange accent period */
+.accent {
+  color: var(--color-accent);
+}
+
+/* Project collection */
+.projectList {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tablet layout */
+@media (max-width: 64rem) {
+  .header {
+    margin-bottom: var(--space-16);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 30rem) {
+  .header {
+    margin-bottom: var(--space-10);
+  }
+
+  .eyebrow {
+    margin-bottom: var(--space-3);
+    font-size: var(--font-size-xs);
+  }
+}

@@ -1,5 +1,6 @@
 import Navigation from './components/Navigation/Navigation';
 import Hero from './sections/Hero/Hero';
+import Projects from './sections/Projects/Projects';
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
 
       <main>
         <Hero />
+        <Projects />
       </main>
     </div>
   );
