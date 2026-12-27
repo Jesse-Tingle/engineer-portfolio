@@ -1,0 +1,94 @@
+/* Footer */
+.footer {
+  padding-block: var(--space-8);
+  background-color: var(--color-background);
+}
+
+/* Footer layout */
+.inner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+/* Logo */
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.logoLink svg {
+  width: 3rem;
+  height: auto;
+}
+
+/* Copyright */
+.copyright {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+/* Back to top */
+.backToTop {
+  display: inline-flex;
+  align-items: center;
+  justify-self: end;
+  gap: var(--space-2);
+  min-height: 44px;
+  color: var(--color-text-primary);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.backToTop span {
+  color: var(--color-accent);
+  font-size: var(--font-size-lg);
+  transition: transform var(--transition-base);
+}
+
+.backToTop:hover,
+.backToTop:focus-visible {
+  color: var(--color-accent);
+}
+
+/* Arrow interaction */
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .backToTop:hover span {
+    transform: translateY(-3px);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 48rem) {
+  .footer {
+    padding-block: var(--space-6);
+  }
+
+  .inner {
+    grid-template-columns: 1fr 1fr;
+    row-gap: var(--space-4);
+  }
+
+  .logoLink {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .backToTop {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .copyright {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    font-size: var(--font-size-xs);
+  }
+}
