@@ -1,0 +1,141 @@
+/* Technical skills section */
+.skills {
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+/* Section header */
+.header {
+  margin-bottom: var(--space-16);
+}
+
+.eyebrow {
+  margin-bottom: var(--space-4);
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.accent {
+  color: var(--color-accent);
+}
+
+/* Skills collection */
+.skillList {
+  margin: 0;
+  padding: 0;
+}
+
+/* Individual skill rows */
+.skillRow {
+  display: grid;
+  grid-template-columns: 15rem minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-8);
+  padding-block: var(--space-8);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.skillRow:last-child {
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+/* Category labels */
+.category {
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Technology collection */
+.details {
+  min-width: 0;
+  margin: 0;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-8);
+  row-gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Individual technologies */
+.technology {
+  color: var(--color-text-primary);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-body);
+}
+
+/* Tablet layout */
+@media (max-width: 64rem) {
+  .skillRow {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .technologies {
+    column-gap: var(--space-6);
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 48rem) {
+  .header {
+    margin-bottom: var(--space-10);
+  }
+
+  .skillRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-4);
+    padding-block: var(--space-6);
+  }
+
+  .category {
+    font-size: var(--font-size-sm);
+  }
+
+  .technologies {
+    column-gap: var(--space-5);
+    row-gap: var(--space-2);
+  }
+
+  .technology {
+    font-size: var(--font-size-base);
+  }
+}
+
+/* Small mobile devices */
+@media (max-width: 30rem) {
+  .eyebrow {
+    font-size: var(--font-size-xs);
+    margin-bottom: var(--space-3);
+  }
+
+  .header {
+    margin-bottom: var(--space-8);
+  }
+
+  .skillRow {
+    gap: var(--space-3);
+  }
+
+  .technologies {
+    column-gap: var(--space-4);
+  }
+}
