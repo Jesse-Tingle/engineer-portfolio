@@ -2,6 +2,7 @@ import Navigation from './components/Navigation/Navigation';
 import Hero from './sections/Hero/Hero';
 import Projects from './sections/Projects/Projects';
 import Skills from './sections/Skills/Skills';
+import About from './sections/About/About';
 
 function App() {
   return (
@@ -12,6 +13,7 @@ function App() {
         <Hero />
         <Projects />
         <Skills />
+        <About />
       </main>
     </div>
   );
