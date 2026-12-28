@@ -59,10 +59,7 @@ describe('Contact', () => {
     });
 
     expect(githubLink).toHaveAttribute('href', 'https://github.com/Jesse-Tingle');
-    expect(linkedinLink).toHaveAttribute(
-      'href',
-      'https://www.linkedin.com/in/jesse-tingle/',
-    );
+    expect(linkedinLink).toHaveAttribute('href', 'https://www.linkedin.com/in/jesse-tingle/');
 
     expect(githubLink).toHaveAttribute('target', '_blank');
     expect(linkedinLink).toHaveAttribute('target', '_blank');
@@ -107,9 +104,7 @@ describe('Contact', () => {
 
     await user.click(copyButton);
 
-    expect(status).toHaveTextContent(
-      'Unable to copy. Please select the email address manually.',
-    );
+    expect(status).toHaveTextContent('Unable to copy. Please select the email address manually.');
   });
 
   it('clears the success message after three seconds', async () => {
@@ -149,17 +144,13 @@ describe('Contact', () => {
       fireEvent.click(copyButton);
     });
 
-    expect(status).toHaveTextContent(
-      'Unable to copy. Please select the email address manually.',
-    );
+    expect(status).toHaveTextContent('Unable to copy. Please select the email address manually.');
 
     act(() => {
       vi.advanceTimersByTime(2999);
     });
 
-    expect(status).toHaveTextContent(
-      'Unable to copy. Please select the email address manually.',
-    );
+    expect(status).toHaveTextContent('Unable to copy. Please select the email address manually.');
 
     act(() => {
       vi.advanceTimersByTime(1);
@@ -177,9 +168,7 @@ describe('Contact', () => {
 
     await user.click(copyButton);
 
-    expect(status).toHaveTextContent(
-      'Unable to copy. Please select the email address manually.',
-    );
+    expect(status).toHaveTextContent('Unable to copy. Please select the email address manually.');
 
     await user.click(copyButton);
 
