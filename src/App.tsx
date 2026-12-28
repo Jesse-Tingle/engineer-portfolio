@@ -10,9 +10,13 @@ import Contact from './sections/Contact/Contact';
 function App() {
   return (
     <div id="top">
+      <a className="skip-link" href="#main-content">
+        Skip to main content
+      </a>
+
       <Navigation />
 
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <Projects />
         <Skills />
