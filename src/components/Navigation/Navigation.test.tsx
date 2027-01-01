@@ -108,20 +108,41 @@ describe('Navigation', () => {
     expect(menuButton).toHaveAccessibleName('Open menu');
   });
 
-  it('closes the mobile menu when switching to a desktop viewport', async () => {
-    const { menuButton, mediaQuery } = await openMenu();
+  it('resets the mobile menu when switching between desktop and mobile viewports', async () => {
+    const { user, menuButton, mediaQuery } = await openMenu();
 
+    // Switch to desktop
     act(() => {
       mediaQuery.matches = false;
 
-      const event = Object.assign(new Event('change'), {
-        matches: false,
-      });
-
-      mediaQuery.dispatchEvent(event);
+      mediaQuery.dispatchEvent(
+        Object.assign(new Event('change'), {
+          matches: false,
+        }),
+      );
     });
 
     expect(menuButton).toHaveAttribute('aria-expanded', 'false');
     expect(menuButton).toHaveAccessibleName('Open menu');
+
+    // Switch back to mobile
+    act(() => {
+      mediaQuery.matches = true;
+
+      mediaQuery.dispatchEvent(
+        Object.assign(new Event('change'), {
+          matches: true,
+        }),
+      );
+    });
+
+    expect(menuButton).toHaveAttribute('aria-expanded', 'false');
+    expect(menuButton).toHaveAccessibleName('Open menu');
+
+    // Confirm the menu remains interactive
+    await user.click(menuButton);
+
+    expect(menuButton).toHaveAttribute('aria-expanded', 'true');
+    expect(menuButton).toHaveAccessibleName('Close menu');
   });
 });
